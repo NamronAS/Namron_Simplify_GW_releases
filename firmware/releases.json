@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "om": "Namron Simplify firmware og release notes. Generert fra innhold/firmware.json i simplify-namron-com.",
+  "oppdatert": "2026-12-03T12:33:24.394Z",
+  "enheter": [
+    {
+      "id": "smarthub",
+      "navn": {
+        "no": "Namron Simplify Smart hub",
+        "en": "Namron Simplify Smart hub",
+        "sv": "Namron Simplify Smart hub",
+        "da": "Namron Simplify Smart hub"
+      },
+      "nr": "4512790",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_gw-768x768.png",
+      "versjoner": [
+        {
+          "versjon": "0.2.15",
+          "spor": "hub",
+          "dato": "2026-11-23",
+          "viktig": {
+            "no": "**Viktig før oppdatering!** Gatewayen får en ny automasjonsmotor. Automasjoner med fjernkontroller som er laget i den gamle motoren, støttes ikke og må lages på nytt. Appen viser hvilke automasjoner dette gjelder. Oppdater Simplify-appen til siste versjon før du oppdaterer gatewayen.",
+            "en": "**Important before updating!** The gateway gets a new automation engine. Automations with remotes made in the old engine are not supported and must be created again. The app shows which automations this applies to. Update the Simplify app to the latest version before you update the gateway.",
+            "sv": "**Viktigt före uppdatering!** Gatewayen får en ny automationsmotor. Automationer med fjärrkontroller som skapats i den gamla motorn stöds inte och måste skapas på nytt. Appen visar vilka automationer detta gäller. Uppdatera Simplify-appen till senaste versionen innan du uppdaterar gatewayen.",
+            "da": "**Vigtigt før opdatering!** Gatewayen får en ny automationsmotor. Automationer med fjernbetjeninger, der er lavet i den gamle motor, understøttes ikke og skal laves igen. Appen viser, hvilke automationer det gælder. Opdater Simplify-appen til den nyeste version, før du opdaterer gatewayen."
+          },
+          "viktigHtml": {
+            "no": "<p><strong>Viktig før oppdatering!</strong> Gatewayen får en ny automasjonsmotor. Automasjoner med fjernkontroller som er laget i den gamle motoren, støttes ikke og må lages på nytt. Appen viser hvilke automasjoner dette gjelder. Oppdater Simplify-appen til siste versjon før du oppdaterer gatewayen.</p>",
+            "en": "<p><strong>Important before updating!</strong> The gateway gets a new automation engine. Automations with remotes made in the old engine are not supported and must be created again. The app shows which automations this applies to. Update the Simplify app to the latest version before you update the gateway.</p>",
+            "sv": "<p><strong>Viktigt före uppdatering!</strong> Gatewayen får en ny automationsmotor. Automationer med fjärrkontroller som skapats i den gamla motorn stöds inte och måste skapas på nytt. Appen visar vilka automationer detta gäller. Uppdatera Simplify-appen till senaste versionen innan du uppdaterar gatewayen.</p>",
+            "da": "<p><strong>Vigtigt før opdatering!</strong> Gatewayen får en ny automationsmotor. Automationer med fjernbetjeninger, der er lavet i den gamle motor, understøttes ikke og skal laves igen. Appen viser, hvilke automationer det gælder. Opdater Simplify-appen til den nyeste version, før du opdaterer gatewayen.</p>"
+          },
+          "notes": {
+            "no": "## Nytt\n- Ny automasjonsmotor\n- Du kan slå automasjoner av og på\n- Fjernkontroller kan nå bindes til flere enheter og grupper samtidig\n- Tilpasset nordiske forhold: Astro-automasjoner fungerer nå også i perioder med midnattssol og mørketid. Dager uten soloppgang eller solnedgang håndteres riktig, og automasjonene dine fortsetter som normalt hele året, også nord for polarsirkelen.\n\n## Automasjoner og astro\n- Automasjoner som utløses av bevegelsessensorer, gikk flere ganger. Dette er rettet.\n- Hvis du hadde flere værtriggere, ble bare én av dem utløst. Nå utløses alle.\n- Tidene for soloppgang og solnedgang er riktige igjen. Feilen på ett minutt er rettet, og handlinger som skal skje «før soloppgang» og «før solnedgang» utløses som de skal.\n- Henting av vær og soltider er gjort mer robust. De hentes nå hver for seg og prøver på nytt uavhengig av hverandre.\n- Planlagte automasjoner ble ikke utløst på søndager. Dette er rettet.\n\n## Lys og grupper\n- Fargetemperatur og RGB virker nå når du styrer grupper\n- Lysstyrken på en gruppe kan settes til 1 % uten at lysene slår seg av\n- Dimmehastighet er lagt til igjen for Namron Zigbee Smart Plug Dimmer 150W\n- Innstillingene for Namron Simplify Rotary Switch (Y811) – Zigbee rapporteres nå riktig\n\n## Stabilitet\n- Synkroniseringen av BLE Mesh-konfigurasjonen kunne henge. Gatewayen gjenoppretter nå dette selv på under 30 sekunder.\n",
+            "en": "## New\n- New automation engine\n- You can turn automations on and off\n- Remotes can now be bound to several devices and groups at the same time\n- Adapted to Nordic conditions: Astro automations now also work during periods of midnight sun and polar night. Days without sunrise or sunset are handled correctly, and your automations carry on as normal all year round, including north of the Arctic Circle.\n\n## Automations and astro\n- Automations triggered by motion sensors ran several times. This has been fixed.\n- If you had several weather triggers, only one of them was triggered. Now all of them are.\n- Sunrise and sunset times are correct again. The one-minute error has been fixed, and actions set to happen «before sunrise» and «before sunset» are triggered as they should be.\n- Fetching weather and sun times is more robust. They are now fetched separately and retried independently of each other.\n- Scheduled automations were not triggered on Sundays. This has been fixed.\n\n## Lights and groups\n- Colour temperature and RGB now work when you control groups\n- The brightness of a group can be set to 1 % without the lights turning off\n- Dimming speed has been added back for Namron Zigbee Smart Plug Dimmer 150W\n- The settings for Namron Simplify Rotary Switch (Y811) – Zigbee are now reported correctly\n\n## Stability\n- Synchronisation of the BLE Mesh configuration could hang. The gateway now recovers from this by itself in less than 30 seconds.\n",
+            "sv": "## Nytt\n- Ny automationsmotor\n- Du kan slå på och av automationer\n- Fjärrkontroller kan nu bindas till flera enheter och grupper samtidigt\n- Anpassad för nordiska förhållanden: Astro-automationer fungerar nu även under perioder med midnattssol och polarnatt. Dagar utan soluppgång eller solnedgång hanteras korrekt, och dina automationer fortsätter som vanligt hela året, även norr om polcirkeln.\n\n## Automationer och astro\n- Automationer som utlöses av rörelsesensorer kördes flera gånger. Detta är åtgärdat.\n- Om du hade flera vädertriggers utlöstes bara en av dem. Nu utlöses alla.\n- Tiderna för soluppgång och solnedgång är rätt igen. Felet på en minut är åtgärdat, och åtgärder som ska ske «före soluppgång» och «före solnedgång» utlöses som de ska.\n- Hämtningen av väder och soltider har gjorts mer robust. De hämtas nu var för sig och försöker igen oberoende av varandra.\n- Schemalagda automationer utlöstes inte på söndagar. Detta är åtgärdat.\n\n## Ljus och grupper\n- Färgtemperatur och RGB fungerar nu när du styr grupper\n- Ljusstyrkan för en grupp kan ställas in på 1 % utan att lamporna släcks\n- Dimringshastighet har lagts till igen för Namron Zigbee Smart Plug Dimmer 150W\n- Inställningarna för Namron Simplify Rotary Switch (Y811) – Zigbee rapporteras nu korrekt\n\n## Stabilitet\n- Synkroniseringen av BLE Mesh-konfigurationen kunde hänga sig. Gatewayen återställer nu detta själv på under 30 sekunder.\n",
+            "da": "## Nyt\n- Ny automationsmotor\n- Du kan slå automationer til og fra\n- Fjernbetjeninger kan nu bindes til flere enheder og grupper på samme tid\n- Tilpasset nordiske forhold: Astro-automationer virker nu også i perioder med midnatssol og mørketid. Dage uden solopgang eller solnedgang håndteres korrekt, og dine automationer fortsætter som normalt hele året, også nord for polarcirklen.\n\n## Automationer og astro\n- Automationer, der udløses af bevægelsessensorer, kørte flere gange. Dette er rettet.\n- Hvis du havde flere vejrtriggere, blev kun én af dem udløst. Nu udløses alle.\n- Tiderne for solopgang og solnedgang er korrekte igen. Fejlen på ét minut er rettet, og handlinger, der skal ske «før solopgang» og «før solnedgang», udløses, som de skal.\n- Hentning af vejr og soltider er gjort mere robust. De hentes nu hver for sig og prøver igen uafhængigt af hinanden.\n- Planlagte automationer blev ikke udløst om søndagen. Dette er rettet.\n\n## Lys og grupper\n- Farvetemperatur og RGB virker nu, når du styrer grupper\n- Lysstyrken på en gruppe kan sættes til 1 % uden at lyset slukker\n- Dæmpningshastighed er tilføjet igen for Namron Zigbee Smart Plug Dimmer 150W\n- Indstillingerne for Namron Simplify Rotary Switch (Y811) – Zigbee rapporteres nu korrekt\n\n## Stabilitet\n- Synkroniseringen af BLE Mesh-konfigurationen kunne hænge. Gatewayen genopretter nu selv dette på under 30 sekunder.\n"
+          },
+          "notesHtml": {
+            "no": "<h2 id=\"fw-smarthub-0-2-15-no-nytt\">Nytt</h2><ul><li>Ny automasjonsmotor</li><li>Du kan slå automasjoner av og på</li><li>Fjernkontroller kan nå bindes til flere enheter og grupper samtidig</li><li>Tilpasset nordiske forhold: Astro-automasjoner fungerer nå også i perioder med midnattssol og mørketid. Dager uten soloppgang eller solnedgang håndteres riktig, og automasjonene dine fortsetter som normalt hele året, også nord for polarsirkelen.</li></ul><h2 id=\"fw-smarthub-0-2-15-no-automasjoner-og-astro\">Automasjoner og astro</h2><ul><li>Automasjoner som utløses av bevegelsessensorer, gikk flere ganger. Dette er rettet.</li><li>Hvis du hadde flere værtriggere, ble bare én av dem utløst. Nå utløses alle.</li><li>Tidene for soloppgang og solnedgang er riktige igjen. Feilen på ett minutt er rettet, og handlinger som skal skje «før soloppgang» og «før solnedgang» utløses som de skal.</li><li>Henting av vær og soltider er gjort mer robust. De hentes nå hver for seg og prøver på nytt uavhengig av hverandre.</li><li>Planlagte automasjoner ble ikke utløst på søndager. Dette er rettet.</li></ul><h2 id=\"fw-smarthub-0-2-15-no-lys-og-grupper\">Lys og grupper</h2><ul><li>Fargetemperatur og RGB virker nå når du styrer grupper</li><li>Lysstyrken på en gruppe kan settes til 1 % uten at lysene slår seg av</li><li>Dimmehastighet er lagt til igjen for Namron Zigbee Smart Plug Dimmer 150W</li><li>Innstillingene for Namron Simplify Rotary Switch (Y811) – Zigbee rapporteres nå riktig</li></ul><h2 id=\"fw-smarthub-0-2-15-no-stabilitet\">Stabilitet</h2><ul><li>Synkroniseringen av BLE Mesh-konfigurasjonen kunne henge. Gatewayen gjenoppretter nå dette selv på under 30 sekunder.</li></ul>",
+            "en": "<h2 id=\"fw-smarthub-0-2-15-en-new\">New</h2><ul><li>New automation engine</li><li>You can turn automations on and off</li><li>Remotes can now be bound to several devices and groups at the same time</li><li>Adapted to Nordic conditions: Astro automations now also work during periods of midnight sun and polar night. Days without sunrise or sunset are handled correctly, and your automations carry on as normal all year round, including north of the Arctic Circle.</li></ul><h2 id=\"fw-smarthub-0-2-15-en-automations-and-astro\">Automations and astro</h2><ul><li>Automations triggered by motion sensors ran several times. This has been fixed.</li><li>If you had several weather triggers, only one of them was triggered. Now all of them are.</li><li>Sunrise and sunset times are correct again. The one-minute error has been fixed, and actions set to happen «before sunrise» and «before sunset» are triggered as they should be.</li><li>Fetching weather and sun times is more robust. They are now fetched separately and retried independently of each other.</li><li>Scheduled automations were not triggered on Sundays. This has been fixed.</li></ul><h2 id=\"fw-smarthub-0-2-15-en-lights-and-groups\">Lights and groups</h2><ul><li>Colour temperature and RGB now work when you control groups</li><li>The brightness of a group can be set to 1 % without the lights turning off</li><li>Dimming speed has been added back for Namron Zigbee Smart Plug Dimmer 150W</li><li>The settings for Namron Simplify Rotary Switch (Y811) – Zigbee are now reported correctly</li></ul><h2 id=\"fw-smarthub-0-2-15-en-stability\">Stability</h2><ul><li>Synchronisation of the BLE Mesh configuration could hang. The gateway now recovers from this by itself in less than 30 seconds.</li></ul>",
+            "sv": "<h2 id=\"fw-smarthub-0-2-15-sv-nytt\">Nytt</h2><ul><li>Ny automationsmotor</li><li>Du kan slå på och av automationer</li><li>Fjärrkontroller kan nu bindas till flera enheter och grupper samtidigt</li><li>Anpassad för nordiska förhållanden: Astro-automationer fungerar nu även under perioder med midnattssol och polarnatt. Dagar utan soluppgång eller solnedgång hanteras korrekt, och dina automationer fortsätter som vanligt hela året, även norr om polcirkeln.</li></ul><h2 id=\"fw-smarthub-0-2-15-sv-automationer-och-astro\">Automationer och astro</h2><ul><li>Automationer som utlöses av rörelsesensorer kördes flera gånger. Detta är åtgärdat.</li><li>Om du hade flera vädertriggers utlöstes bara en av dem. Nu utlöses alla.</li><li>Tiderna för soluppgång och solnedgång är rätt igen. Felet på en minut är åtgärdat, och åtgärder som ska ske «före soluppgång» och «före solnedgång» utlöses som de ska.</li><li>Hämtningen av väder och soltider har gjorts mer robust. De hämtas nu var för sig och försöker igen oberoende av varandra.</li><li>Schemalagda automationer utlöstes inte på söndagar. Detta är åtgärdat.</li></ul><h2 id=\"fw-smarthub-0-2-15-sv-ljus-och-grupper\">Ljus och grupper</h2><ul><li>Färgtemperatur och RGB fungerar nu när du styr grupper</li><li>Ljusstyrkan för en grupp kan ställas in på 1 % utan att lamporna släcks</li><li>Dimringshastighet har lagts till igen för Namron Zigbee Smart Plug Dimmer 150W</li><li>Inställningarna för Namron Simplify Rotary Switch (Y811) – Zigbee rapporteras nu korrekt</li></ul><h2 id=\"fw-smarthub-0-2-15-sv-stabilitet\">Stabilitet</h2><ul><li>Synkroniseringen av BLE Mesh-konfigurationen kunde hänga sig. Gatewayen återställer nu detta själv på under 30 sekunder.</li></ul>",
+            "da": "<h2 id=\"fw-smarthub-0-2-15-da-nyt\">Nyt</h2><ul><li>Ny automationsmotor</li><li>Du kan slå automationer til og fra</li><li>Fjernbetjeninger kan nu bindes til flere enheder og grupper på samme tid</li><li>Tilpasset nordiske forhold: Astro-automationer virker nu også i perioder med midnatssol og mørketid. Dage uden solopgang eller solnedgang håndteres korrekt, og dine automationer fortsætter som normalt hele året, også nord for polarcirklen.</li></ul><h2 id=\"fw-smarthub-0-2-15-da-automationer-og-astro\">Automationer og astro</h2><ul><li>Automationer, der udløses af bevægelsessensorer, kørte flere gange. Dette er rettet.</li><li>Hvis du havde flere vejrtriggere, blev kun én af dem udløst. Nu udløses alle.</li><li>Tiderne for solopgang og solnedgang er korrekte igen. Fejlen på ét minut er rettet, og handlinger, der skal ske «før solopgang» og «før solnedgang», udløses, som de skal.</li><li>Hentning af vejr og soltider er gjort mere robust. De hentes nu hver for sig og prøver igen uafhængigt af hinanden.</li><li>Planlagte automationer blev ikke udløst om søndagen. Dette er rettet.</li></ul><h2 id=\"fw-smarthub-0-2-15-da-lys-og-grupper\">Lys og grupper</h2><ul><li>Farvetemperatur og RGB virker nu, når du styrer grupper</li><li>Lysstyrken på en gruppe kan sættes til 1 % uden at lyset slukker</li><li>Dæmpningshastighed er tilføjet igen for Namron Zigbee Smart Plug Dimmer 150W</li><li>Indstillingerne for Namron Simplify Rotary Switch (Y811) – Zigbee rapporteres nu korrekt</li></ul><h2 id=\"fw-smarthub-0-2-15-da-stabilitet\">Stabilitet</h2><ul><li>Synkroniseringen af BLE Mesh-konfigurationen kunne hænge. Gatewayen genopretter nu selv dette på under 30 sekunder.</li></ul>"
+          },
+          "url": "https://raw.githubusercontent.com/NamronAS/Namron_Simplify_GW_releases/main/firmware/bin/43361c2932104cba8d4b4774c4afee86.VZW03B-Gateway-Namron_0.2.15_20261123141801_OTA.bin",
+          "sha256": "806b57b64799d28f52beed739d50c663cbaec00aae0bdc5d6cab2f55d83d6c87"
+        }
+      ]
+    },
+    {
+      "id": "dimmer",
+      "navn": {
+        "no": "Simplify Dimmer",
+        "en": "Simplify Dimmer",
+        "sv": "Simplify Dimmer",
+        "da": "Simplify Dæmper"
+      },
+      "nr": "4512791",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_dimmer_puck-768x768.png",
+      "versjoner": [
+        {
+          "versjon": "1.14",
+          "spor": "ble",
+          "dato": ""
+        },
+        {
+          "versjon": "1.13",
+          "spor": "zigbee",
+          "dato": ""
+        }
+      ]
+    },
+    {
+      "id": "rele",
+      "navn": {
+        "no": "Simplify Relé",
+        "en": "Simplify Relay",
+        "sv": "Simplify Relä",
+        "da": "Simplify Relæ"
+      },
+      "nr": "4512792",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_relay_puck-768x768.png",
+      "versjoner": [
+        {
+          "versjon": "1.21",
+          "spor": "zigbee",
+          "dato": ""
+        },
+        {
+          "versjon": "1.14",
+          "spor": "ble",
+          "dato": ""
+        }
+      ]
+    },
+    {
+      "id": "kanalbryter",
+      "navn": {
+        "no": "Simplify Kanalbryter",
+        "en": "Simplify Channel Switch",
+        "sv": "Simplify Kanalbrytare",
+        "da": "Simplify Kanalkontakt"
+      },
+      "nr": "4512793",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_remote_white-768x768.png",
+      "versjoner": [
+        {
+          "versjon": "1.21 FW40",
+          "spor": "zigbee",
+          "dato": "2026-11-24",
+          "notes": {
+            "no": "Etter en OTA-oppdatering vil enheten vente i 20 sekunder før den umiddelbart ber om OTA-firmware fra gatewayen.\nTidsintervallet for når enheten ber om ny firmware fra gatewayen, er satt til 10 timer.\n",
+            "en": "After an OTA update, the device will wait for 20 seconds before immediately requesting the OTA firmware from the gateway.\nThe time interval for the device to request new firmware from the gateway has been set to 10 hours.\n",
+            "sv": "Efter en OTA-uppdatering väntar enheten i 20 sekunder innan den omedelbart begär OTA-firmware från gatewayen.\nTidsintervallet för hur ofta enheten begär ny firmware från gatewayen har ställts in på 10 timmar.\n",
+            "da": "Efter en OTA-opdatering venter enheden i 20 sekunder, før den straks anmoder om OTA-firmwaren fra gatewayen.\nTidsintervallet for, hvornår enheden anmoder om ny firmware fra gatewayen, er indstillet til 10 timer.\n"
+          },
+          "notesHtml": {
+            "no": "<p>Etter en OTA-oppdatering vil enheten vente i 20 sekunder før den umiddelbart ber om OTA-firmware fra gatewayen.<br>Tidsintervallet for når enheten ber om ny firmware fra gatewayen, er satt til 10 timer.</p>",
+            "en": "<p>After an OTA update, the device will wait for 20 seconds before immediately requesting the OTA firmware from the gateway.<br>The time interval for the device to request new firmware from the gateway has been set to 10 hours.</p>",
+            "sv": "<p>Efter en OTA-uppdatering väntar enheten i 20 sekunder innan den omedelbart begär OTA-firmware från gatewayen.<br>Tidsintervallet för hur ofta enheten begär ny firmware från gatewayen har ställts in på 10 timmar.</p>",
+            "da": "<p>Efter en OTA-opdatering venter enheden i 20 sekunder, før den straks anmoder om OTA-firmwaren fra gatewayen.<br>Tidsintervallet for, hvornår enheden anmoder om ny firmware fra gatewayen, er indstillet til 10 timer.</p>"
+          }
+        },
+        {
+          "versjon": "1.20",
+          "spor": "zigbee",
+          "dato": ""
+        },
+        {
+          "versjon": "1.14",
+          "spor": "ble",
+          "dato": ""
+        }
+      ]
+    },
+    {
+      "id": "dreiebryter",
+      "navn": {
+        "no": "Simplify Dreiebryter",
+        "en": "Simplify Rotary Remote",
+        "sv": "Simplify Vridbrytare",
+        "da": "Simplify Drejekontakt"
+      },
+      "nr": "4512797",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2026/09/4512797-1-768x798.png",
+      "versjoner": []
+    },
+    {
+      "id": "termostat",
+      "navn": {
+        "no": "Simplify Termostat",
+        "en": "Simplify Thermostat",
+        "sv": "Simplify Termostat",
+        "da": "Simplify Termostat"
+      },
+      "nr": "4512795",
+      "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/Simplify_thermostat_white-768x768.png",
+      "versjoner": []
+    }
+  ]
+}
