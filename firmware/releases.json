@@ -1,7 +1,7 @@
 {
   "format": 1,
   "om": "Namron Simplify firmware og release notes. Generert fra innhold/firmware.json i simplify-namron-com.",
-  "oppdatert": "2026-12-03T12:33:24.394Z",
+  "oppdatert": "2026-12-04T14:43:54.415Z",
   "enheter": [
     {
       "id": "smarthub",
@@ -57,18 +57,7 @@
       },
       "nr": "4512791",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_dimmer_puck-768x768.png",
-      "versjoner": [
-        {
-          "versjon": "1.14",
-          "spor": "ble",
-          "dato": ""
-        },
-        {
-          "versjon": "1.13",
-          "spor": "zigbee",
-          "dato": ""
-        }
-      ]
+      "versjoner": []
     },
     {
       "id": "rele",
@@ -80,18 +69,7 @@
       },
       "nr": "4512792",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_relay_puck-768x768.png",
-      "versjoner": [
-        {
-          "versjon": "1.21",
-          "spor": "zigbee",
-          "dato": ""
-        },
-        {
-          "versjon": "1.14",
-          "spor": "ble",
-          "dato": ""
-        }
-      ]
+      "versjoner": []
     },
     {
       "id": "kanalbryter",
@@ -103,35 +81,7 @@
       },
       "nr": "4512793",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_remote_white-768x768.png",
-      "versjoner": [
-        {
-          "versjon": "1.21 FW40",
-          "spor": "zigbee",
-          "dato": "2026-11-24",
-          "notes": {
-            "no": "Etter en OTA-oppdatering vil enheten vente i 20 sekunder før den umiddelbart ber om OTA-firmware fra gatewayen.\nTidsintervallet for når enheten ber om ny firmware fra gatewayen, er satt til 10 timer.\n",
-            "en": "After an OTA update, the device will wait for 20 seconds before immediately requesting the OTA firmware from the gateway.\nThe time interval for the device to request new firmware from the gateway has been set to 10 hours.\n",
-            "sv": "Efter en OTA-uppdatering väntar enheten i 20 sekunder innan den omedelbart begär OTA-firmware från gatewayen.\nTidsintervallet för hur ofta enheten begär ny firmware från gatewayen har ställts in på 10 timmar.\n",
-            "da": "Efter en OTA-opdatering venter enheden i 20 sekunder, før den straks anmoder om OTA-firmwaren fra gatewayen.\nTidsintervallet for, hvornår enheden anmoder om ny firmware fra gatewayen, er indstillet til 10 timer.\n"
-          },
-          "notesHtml": {
-            "no": "<p>Etter en OTA-oppdatering vil enheten vente i 20 sekunder før den umiddelbart ber om OTA-firmware fra gatewayen.<br>Tidsintervallet for når enheten ber om ny firmware fra gatewayen, er satt til 10 timer.</p>",
-            "en": "<p>After an OTA update, the device will wait for 20 seconds before immediately requesting the OTA firmware from the gateway.<br>The time interval for the device to request new firmware from the gateway has been set to 10 hours.</p>",
-            "sv": "<p>Efter en OTA-uppdatering väntar enheten i 20 sekunder innan den omedelbart begär OTA-firmware från gatewayen.<br>Tidsintervallet för hur ofta enheten begär ny firmware från gatewayen har ställts in på 10 timmar.</p>",
-            "da": "<p>Efter en OTA-opdatering venter enheden i 20 sekunder, før den straks anmoder om OTA-firmwaren fra gatewayen.<br>Tidsintervallet for, hvornår enheden anmoder om ny firmware fra gatewayen, er indstillet til 10 timer.</p>"
-          }
-        },
-        {
-          "versjon": "1.20",
-          "spor": "zigbee",
-          "dato": ""
-        },
-        {
-          "versjon": "1.14",
-          "spor": "ble",
-          "dato": ""
-        }
-      ]
+      "versjoner": []
     },
     {
       "id": "dreiebryter",
