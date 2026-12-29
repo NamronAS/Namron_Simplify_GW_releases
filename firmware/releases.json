@@ -1,7 +1,8 @@
 {
   "format": 1,
   "om": "Namron Simplify firmware og release notes. Generert fra innhold/firmware.json i simplify-namron-com.",
-  "oppdatert": "2026-12-04T14:43:54.415Z",
+  "oppdatert": "2026-12-29T09:39:19.939Z",
+  "side": "https://simplify.namron.com/firmware/",
   "enheter": [
     {
       "id": "smarthub",
@@ -12,8 +13,40 @@
         "da": "Namron Simplify Smart hub"
       },
       "nr": "4512790",
+      "side": "https://simplify.namron.com/firmware/#fw-smarthub",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_gw-768x768.png",
       "versjoner": [
+        {
+          "versjon": "0.2.19",
+          "spor": "hub",
+          "dato": "2026-12-29",
+          "viktig": {
+            "no": "**Oppdaterer du fra en versjon eldre enn 0.2.15?** Da får Smart hub den nye automasjonsmotoren. Automasjoner med fjernkontroller fra den gamle motoren må lages på nytt, og appen viser hvilke det gjelder. Oppdater Simplify-appen til siste versjon først.",
+            "en": "**Updating from a version older than 0.2.15?** Then the Smart hub gets the new automation engine. Automations with remotes from the old engine must be created again, and the app shows which ones. Update the Simplify app to the latest version first.",
+            "sv": "**Uppdaterar du från en version äldre än 0.2.15?** Då får Smart hub den nya automationsmotorn. Automationer med fjärrkontroller från den gamla motorn måste skapas på nytt, och appen visar vilka det gäller. Uppdatera Simplify-appen till senaste versionen först.",
+            "da": "**Opdaterer du fra en version ældre end 0.2.15?** Så får Smart hub den nye automationsmotor. Automationer med fjernbetjeninger fra den gamle motor skal laves igen, og appen viser, hvilke det gælder. Opdater Simplify-appen til den nyeste version først."
+          },
+          "viktigHtml": {
+            "no": "<p><strong>Oppdaterer du fra en versjon eldre enn 0.2.15?</strong> Da får Smart hub den nye automasjonsmotoren. Automasjoner med fjernkontroller fra den gamle motoren må lages på nytt, og appen viser hvilke det gjelder. Oppdater Simplify-appen til siste versjon først.</p>",
+            "en": "<p><strong>Updating from a version older than 0.2.15?</strong> Then the Smart hub gets the new automation engine. Automations with remotes from the old engine must be created again, and the app shows which ones. Update the Simplify app to the latest version first.</p>",
+            "sv": "<p><strong>Uppdaterar du från en version äldre än 0.2.15?</strong> Då får Smart hub den nya automationsmotorn. Automationer med fjärrkontroller från den gamla motorn måste skapas på nytt, och appen visar vilka det gäller. Uppdatera Simplify-appen till senaste versionen först.</p>",
+            "da": "<p><strong>Opdaterer du fra en version ældre end 0.2.15?</strong> Så får Smart hub den nye automationsmotor. Automationer med fjernbetjeninger fra den gamle motor skal laves igen, og appen viser, hvilke det gælder. Opdater Simplify-appen til den nyeste version først.</p>"
+          },
+          "notes": {
+            "no": "## Nytt\n- Automasjoner kan endre lysstyrke og farge gradvis over en tid du velger\n- Nye funksjoner for vribryteren og RGBW-kontrolleren for LED-lister\n- Zigbee- og BLE Mesh-enheter kan konfigureres på nytt fra appen\n- Appen viser fremdriften når Zigbee-enheter oppdateres\n\n## Rettet\n- «Sett lysstyrke X % over X minutter»: dimmeren startet alltid fra laveste lysstyrke, også når lyset allerede var på. Nå starter den fra lysstyrken den har.\n- Feilmeldingen «Sync mesh config timed out» er rettet\n- Navnet på Smart hub lastes nå riktig\n- En BLE Mesh-enhet kunne bli lagt til selv om innlemmingen feilet. Dette er rettet.\n\n## Forbedret\n- Raskere og mer pålitelig å legge til Zigbee-enheter og BLE Mesh-grupper\n- Bedre håndtering av BLE Mesh-enheter med Namron-spesifikke funksjoner, med nye forsøk når en kommando ikke kommer fram\n- Mer stabil forbindelse til skyen\n",
+            "en": "## New\n- Automations can change brightness and colour gradually over a time you choose\n- New features for the rotary switch and the RGBW controller for LED strips\n- Zigbee and BLE Mesh devices can be reconfigured from the app\n- The app shows the progress when Zigbee devices are updated\n\n## Fixed\n- «Set brightness X % over X minutes»: the dimmer always started from the lowest brightness, even when the light was already on. It now starts from its current brightness.\n- The error message «Sync mesh config timed out» has been fixed\n- The Smart hub name now loads correctly\n- A BLE Mesh device could be added even though provisioning failed. This has been fixed.\n\n## Improved\n- Faster and more reliable adding of Zigbee devices and BLE Mesh groups\n- Better handling of BLE Mesh devices with Namron-specific features, with retries when a command does not get through\n- More stable connection to the cloud\n",
+            "sv": "## Nytt\n- Automationer kan ändra ljusstyrka och färg gradvis under en tid du väljer\n- Nya funktioner för vridbrytaren och RGBW-kontrollern för LED-slingor\n- Zigbee- och BLE Mesh-enheter kan konfigureras om från appen\n- Appen visar förloppet när Zigbee-enheter uppdateras\n\n## Åtgärdat\n- «Ställ in ljusstyrka X % under X minuter»: dimmern startade alltid från lägsta ljusstyrka, även när ljuset redan var tänt. Nu startar den från ljusstyrkan den har.\n- Felmeddelandet «Sync mesh config timed out» är åtgärdat\n- Namnet på Smart hub läses nu in korrekt\n- En BLE Mesh-enhet kunde läggas till trots att inkluderingen misslyckades. Detta är åtgärdat.\n\n## Förbättrat\n- Snabbare och mer tillförlitligt att lägga till Zigbee-enheter och BLE Mesh-grupper\n- Bättre hantering av BLE Mesh-enheter med Namron-specifika funktioner, med nya försök när ett kommando inte når fram\n- Stabilare anslutning till molnet\n",
+            "da": "## Nyt\n- Automationer kan ændre lysstyrke og farve gradvist over en tid, du vælger\n- Nye funktioner til drejekontakten og RGBW-controlleren til LED-strips\n- Zigbee- og BLE Mesh-enheder kan konfigureres igen fra appen\n- Appen viser forløbet, når Zigbee-enheder opdateres\n\n## Rettet\n- «Sæt lysstyrke X % over X minutter»: dæmperen startede altid fra laveste lysstyrke, også når lyset allerede var tændt. Nu starter den fra den lysstyrke, den har.\n- Fejlmeddelelsen «Sync mesh config timed out» er rettet\n- Navnet på Smart hub indlæses nu korrekt\n- En BLE Mesh-enhed kunne blive tilføjet, selvom inkluderingen mislykkedes. Dette er rettet.\n\n## Forbedret\n- Hurtigere og mere pålideligt at tilføje Zigbee-enheder og BLE Mesh-grupper\n- Bedre håndtering af BLE Mesh-enheder med Namron-specifikke funktioner, med nye forsøg, når en kommando ikke når frem\n- Mere stabil forbindelse til skyen\n"
+          },
+          "notesHtml": {
+            "no": "<h2 id=\"fw-smarthub-0-2-19-no-nytt\">Nytt</h2><ul><li>Automasjoner kan endre lysstyrke og farge gradvis over en tid du velger</li><li>Nye funksjoner for vribryteren og RGBW-kontrolleren for LED-lister</li><li>Zigbee- og BLE Mesh-enheter kan konfigureres på nytt fra appen</li><li>Appen viser fremdriften når Zigbee-enheter oppdateres</li></ul><h2 id=\"fw-smarthub-0-2-19-no-rettet\">Rettet</h2><ul><li>«Sett lysstyrke X % over X minutter»: dimmeren startet alltid fra laveste lysstyrke, også når lyset allerede var på. Nå starter den fra lysstyrken den har.</li><li>Feilmeldingen «Sync mesh config timed out» er rettet</li><li>Navnet på Smart hub lastes nå riktig</li><li>En BLE Mesh-enhet kunne bli lagt til selv om innlemmingen feilet. Dette er rettet.</li></ul><h2 id=\"fw-smarthub-0-2-19-no-forbedret\">Forbedret</h2><ul><li>Raskere og mer pålitelig å legge til Zigbee-enheter og BLE Mesh-grupper</li><li>Bedre håndtering av BLE Mesh-enheter med Namron-spesifikke funksjoner, med nye forsøk når en kommando ikke kommer fram</li><li>Mer stabil forbindelse til skyen</li></ul>",
+            "en": "<h2 id=\"fw-smarthub-0-2-19-en-new\">New</h2><ul><li>Automations can change brightness and colour gradually over a time you choose</li><li>New features for the rotary switch and the RGBW controller for LED strips</li><li>Zigbee and BLE Mesh devices can be reconfigured from the app</li><li>The app shows the progress when Zigbee devices are updated</li></ul><h2 id=\"fw-smarthub-0-2-19-en-fixed\">Fixed</h2><ul><li>«Set brightness X % over X minutes»: the dimmer always started from the lowest brightness, even when the light was already on. It now starts from its current brightness.</li><li>The error message «Sync mesh config timed out» has been fixed</li><li>The Smart hub name now loads correctly</li><li>A BLE Mesh device could be added even though provisioning failed. This has been fixed.</li></ul><h2 id=\"fw-smarthub-0-2-19-en-improved\">Improved</h2><ul><li>Faster and more reliable adding of Zigbee devices and BLE Mesh groups</li><li>Better handling of BLE Mesh devices with Namron-specific features, with retries when a command does not get through</li><li>More stable connection to the cloud</li></ul>",
+            "sv": "<h2 id=\"fw-smarthub-0-2-19-sv-nytt\">Nytt</h2><ul><li>Automationer kan ändra ljusstyrka och färg gradvis under en tid du väljer</li><li>Nya funktioner för vridbrytaren och RGBW-kontrollern för LED-slingor</li><li>Zigbee- och BLE Mesh-enheter kan konfigureras om från appen</li><li>Appen visar förloppet när Zigbee-enheter uppdateras</li></ul><h2 id=\"fw-smarthub-0-2-19-sv-atgardat\">Åtgärdat</h2><ul><li>«Ställ in ljusstyrka X % under X minuter»: dimmern startade alltid från lägsta ljusstyrka, även när ljuset redan var tänt. Nu startar den från ljusstyrkan den har.</li><li>Felmeddelandet «Sync mesh config timed out» är åtgärdat</li><li>Namnet på Smart hub läses nu in korrekt</li><li>En BLE Mesh-enhet kunde läggas till trots att inkluderingen misslyckades. Detta är åtgärdat.</li></ul><h2 id=\"fw-smarthub-0-2-19-sv-forbattrat\">Förbättrat</h2><ul><li>Snabbare och mer tillförlitligt att lägga till Zigbee-enheter och BLE Mesh-grupper</li><li>Bättre hantering av BLE Mesh-enheter med Namron-specifika funktioner, med nya försök när ett kommando inte når fram</li><li>Stabilare anslutning till molnet</li></ul>",
+            "da": "<h2 id=\"fw-smarthub-0-2-19-da-nyt\">Nyt</h2><ul><li>Automationer kan ændre lysstyrke og farve gradvist over en tid, du vælger</li><li>Nye funktioner til drejekontakten og RGBW-controlleren til LED-strips</li><li>Zigbee- og BLE Mesh-enheder kan konfigureres igen fra appen</li><li>Appen viser forløbet, når Zigbee-enheder opdateres</li></ul><h2 id=\"fw-smarthub-0-2-19-da-rettet\">Rettet</h2><ul><li>«Sæt lysstyrke X % over X minutter»: dæmperen startede altid fra laveste lysstyrke, også når lyset allerede var tændt. Nu starter den fra den lysstyrke, den har.</li><li>Fejlmeddelelsen «Sync mesh config timed out» er rettet</li><li>Navnet på Smart hub indlæses nu korrekt</li><li>En BLE Mesh-enhed kunne blive tilføjet, selvom inkluderingen mislykkedes. Dette er rettet.</li></ul><h2 id=\"fw-smarthub-0-2-19-da-forbedret\">Forbedret</h2><ul><li>Hurtigere og mere pålideligt at tilføje Zigbee-enheder og BLE Mesh-grupper</li><li>Bedre håndtering af BLE Mesh-enheder med Namron-specifikke funktioner, med nye forsøg, når en kommando ikke når frem</li><li>Mere stabil forbindelse til skyen</li></ul>"
+          },
+          "url": "https://raw.githubusercontent.com/NamronAS/Namron_Simplify_GW_releases/main/firmware/bin/2d2e040c9105461ba6c7c8b553ff3ba1.a60345120253456bb0bf64be9bf9d4aa.f79651a8e10f4776bf793d2e1128fd48.VZW03B-Gateway-Namron_0.2.19_20261219101241_OTA.bin",
+          "sha256": "07b42ae317b077c9f28cdd78d7a3bf0178c77e701e05fc51242174ea40a7b5cc"
+        },
         {
           "versjon": "0.2.15",
           "spor": "hub",
@@ -56,6 +89,7 @@
         "da": "Simplify Dæmper"
       },
       "nr": "4512791",
+      "side": "https://simplify.namron.com/firmware/#fw-dimmer",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_dimmer_puck-768x768.png",
       "versjoner": []
     },
@@ -68,6 +102,7 @@
         "da": "Simplify Relæ"
       },
       "nr": "4512792",
+      "side": "https://simplify.namron.com/firmware/#fw-rele",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_relay_puck-768x768.png",
       "versjoner": []
     },
@@ -80,6 +115,7 @@
         "da": "Simplify Kanalkontakt"
       },
       "nr": "4512793",
+      "side": "https://simplify.namron.com/firmware/#fw-kanalbryter",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/simplify_remote_white-768x768.png",
       "versjoner": []
     },
@@ -92,6 +128,7 @@
         "da": "Simplify Drejekontakt"
       },
       "nr": "4512797",
+      "side": "https://simplify.namron.com/firmware/#fw-dreiebryter",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2026/09/4512797-1-768x798.png",
       "versjoner": []
     },
@@ -104,6 +141,7 @@
         "da": "Simplify Termostat"
       },
       "nr": "4512795",
+      "side": "https://simplify.namron.com/firmware/#fw-termostat",
       "bilde": "https://simplify.namron.com/wp-content/uploads/2025/11/Simplify_thermostat_white-768x768.png",
       "versjoner": []
     }

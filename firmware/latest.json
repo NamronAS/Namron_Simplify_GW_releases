@@ -1,7 +1,8 @@
 {
-  "version": "0.2.15",
-  "url": "https://raw.githubusercontent.com/NamronAS/Namron_Simplify_GW_releases/main/firmware/bin/43361c2932104cba8d4b4774c4afee86.VZW03B-Gateway-Namron_0.2.15_20261123141801_OTA.bin",
-  "sha256": "806b57b64799d28f52beed739d50c663cbaec00aae0bdc5d6cab2f55d83d6c87",
-  "notes": "Important before updating! The gateway gets a new automation engine. Automations with remotes made in the old engine are not supported and must be created again. The app shows which automations this applies to. Update the Simplify app to the latest version before you update the gateway.",
+  "version": "0.2.19",
+  "url": "https://raw.githubusercontent.com/NamronAS/Namron_Simplify_GW_releases/main/firmware/bin/2d2e040c9105461ba6c7c8b553ff3ba1.a60345120253456bb0bf64be9bf9d4aa.f79651a8e10f4776bf793d2e1128fd48.VZW03B-Gateway-Namron_0.2.19_20261219101241_OTA.bin",
+  "sha256": "07b42ae317b077c9f28cdd78d7a3bf0178c77e701e05fc51242174ea40a7b5cc",
+  "notes": "Updating from a version older than 0.2.15? Then the Smart hub gets the new automation engine. Automations with remotes from the old engine must be created again, and the app shows which ones. Update the Simplify app to the latest version first.",
+  "side": "https://simplify.namron.com/firmware/#fw-smarthub",
   "releases": "https://raw.githubusercontent.com/NamronAS/Namron_Simplify_GW_releases/main/firmware/releases.json"
 }
